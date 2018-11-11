@@ -1,0 +1,1 @@
+![Kinect](https://www.lifewire.com/thmb/YnKpcum3teSSBUPZhpsL6Jkr-LY=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/kinectshot2-580732543df78cbc28f45d3f.jpg)
