@@ -1,0 +1,1 @@
+![NFC Tag](https://cdn57.androidauthority.net/wp-content/uploads/2013/09/NFC-tag-induction-circuit.jpg)
