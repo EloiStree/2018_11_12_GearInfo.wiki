@@ -1,0 +1,1 @@
+![MSI VR One](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/09/msi-vr-one-backpack-1.jpg)
