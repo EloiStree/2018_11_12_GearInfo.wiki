@@ -1,1 +1,1 @@
-![Kinect One](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kinect_logo.svg/220px-Kinect_logo.svg.png)
+![Kinect One](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Xbox-One-Kinect.jpg/300px-Xbox-One-Kinect.jpg)
