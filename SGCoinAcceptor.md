@@ -1,0 +1,1 @@
+![Coint acceptor](https://5.imimg.com/data5/ON/NT/MY-14041722/sg-008-multi-coin-acceptor-500x500.png)
