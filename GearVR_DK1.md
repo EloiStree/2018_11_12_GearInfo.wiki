@@ -1,0 +1,1 @@
+![Gear VR DK1](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2014/12/gear-vr-photo-set-20.jpg)
