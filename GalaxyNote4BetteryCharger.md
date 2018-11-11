@@ -1,0 +1,1 @@
+![Galaxy Note4](https://images-na.ssl-images-amazon.com/images/I/71fxaxMkYhL._SX679_.jpg)
