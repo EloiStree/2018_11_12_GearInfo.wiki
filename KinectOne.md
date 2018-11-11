@@ -1,0 +1,1 @@
+![Kinect One](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kinect_logo.svg/220px-Kinect_logo.svg.png)
