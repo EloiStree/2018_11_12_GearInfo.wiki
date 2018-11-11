@@ -1,0 +1,1 @@
+![Galaxy Note 4](https://imgs.inkfrog.com/pix/guaranteecellular/1_0037.png)
