@@ -1,0 +1,1 @@
+![Zoom H1](https://www.zoom-na.com/sites/default/files/styles/product_feature/public/products/product-features/h1_sides.png?itok=cw8s91mB)
