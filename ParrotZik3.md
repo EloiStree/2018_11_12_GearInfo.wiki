@@ -4,3 +4,10 @@
 
 ## Connect the device
 https://www.parrot.com/be/support/products/parrot-zik-3/how-connect-my-parrot-zik-3-headset-bluetooth
+
+
+
+----------------
+
+# Binoral Sound
+[Cool intro](https://youtu.be/Yd5i7TlpzCk)
