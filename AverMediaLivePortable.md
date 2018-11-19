@@ -1,1 +1,1 @@
-![Aver Media Live Portable](https://image.coolblue.be/422x390/products/520726)
+![Aver Media Live Portable](https://image.coolblue.be/max/2048x1536/products/520726)
