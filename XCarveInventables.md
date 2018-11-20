@@ -8,8 +8,20 @@ Looking For:
 - [How to use the X Carve Inventable]() 
 
 ## Easel
-[Hello Easel interface](https://youtu.be/6fndAJSc44M?t=524)
+| Pro  | Counter  |
+|---|:-:|
+|  Easy to use |  Pay Pro Version |
+|  See timing |  |   
 
+- [Hello Easel interface](https://youtu.be/6fndAJSc44M?t=524)
+- [Easel pro overview](https://youtu.be/eL7PqEpA0Qw?t=705)
+
+## Connect to the machine
+1. [Home the machine](https://youtu.be/eL7PqEpA0Qw?t=1096)
+2. [Probe](https://youtu.be/eL7PqEpA0Qw?t=1360)
+
+## Watch the X-Curve cut
+-[Side by side](https://youtu.be/eL7PqEpA0Qw?t=1625)
 
 -----------------------------------
 
