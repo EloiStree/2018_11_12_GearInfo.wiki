@@ -23,6 +23,9 @@ Looking For:
 ## Watch the X-Curve cut
 -[Side by side](https://youtu.be/eL7PqEpA0Qw?t=1625)
 
+## Tead Down
+- [How to build it](https://youtu.be/4L7JO0ranoU?t=3002)
+
 -----------------------------------
 
 [Tinker Cad](https://www.tinkercad.com/#/)
